@@ -3,6 +3,7 @@ import React from "react";
 import { getBooking,removeBooking } from "../data/bookingData";
 import styles from "../styles/booking.module.css";
 
+
 function Bookings() {
   const [errandBooking, setErrandBooking] = React.useState([]);
   const [loading, setLoading] = React.useState(true);
@@ -93,8 +94,7 @@ function Bookings() {
         </div>
       ) : ( 
         <>
-        
-        <a href={"https://wa.me"} target="blank">
+        <a href={`https://wa.me/${process.env.REACT_APP_WHATSAPP_NUMBER}?text=${encodeURIComponent(process.env.REACT_APP_WHATSAPP_MESSAGE)}`} target="blank"  rel="noopener noreferrer">
           <img className={styles.whatsapp} src={'https://res.cloudinary.com/dpvnxaxv4/image/upload/v1797622801/1280px-WhatsApp_Logo_green.svg.png_x4k09u.png'} alt="whatsapp"/>
         </a>
        <RenderBooking booking ={errandBooking} onCancel={handleCancelBooking}/>
@@ -105,7 +105,8 @@ function Bookings() {
 }
 
 function RenderBooking({booking, onCancel}){
-
+         console.log(process.env.REACT_APP_WHATSAPP_NUMBER);
+          console.log(process.env.REACT_APP_WHATSAPP_MESSAGE);
   return(
  <article className={styles.details}>
       {
