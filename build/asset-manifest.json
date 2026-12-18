@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/static/css/main.a31a525e.css",
+    "main.js": "/static/js/main.3beca921.js",
+    "static/js/453.62e0f218.chunk.js": "/static/js/453.62e0f218.chunk.js",
+    "static/media/bookings.png": "/static/media/bookings.62cea660dc3f10a5342c.png",
+    "static/media/loginImg.webp": "/static/media/loginImg.e4a2ca98a70b1462b1b7.webp",
+    "index.html": "/index.html",
+    "main.a31a525e.css.map": "/static/css/main.a31a525e.css.map",
+    "main.3beca921.js.map": "/static/js/main.3beca921.js.map",
+    "453.62e0f218.chunk.js.map": "/static/js/453.62e0f218.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a31a525e.css",
+    "static/js/main.3beca921.js"
+  ]
+}

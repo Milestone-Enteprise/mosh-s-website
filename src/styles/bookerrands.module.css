@@ -1,0 +1,363 @@
+
+
+/* MAIN LAYOUT */
+
+.bookingLayout {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: center;
+    gap: 50px;
+    width: 100%;
+    min-height: 80vh;
+    padding: 7em 5em;
+    box-sizing: border-box;
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.25),
+            rgba(0, 0, 0, 0.25)
+        ),
+        url("../image/bookings.png");
+    
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.overlay{
+    position:absolute;
+    background-size:cover;
+    width: 300px;
+    border-radius: 100%;
+    height: 200px;
+}
+
+/* LEFT SECTION */
+.intro {
+    padding: 1em 0;
+}
+
+.eyebrow {
+    color: #111;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.intro h1 {
+    font-size: 40px;
+    line-height: 1.2;
+    font-weight: 800;
+    margin: 25px 0;
+    color: palevioletred;;
+}
+
+
+.intro > p {
+    color: rgb(227, 81, 130);
+    line-height: 1.9;
+    font-size: 15px;
+    max-width: 430px;
+}
+
+.benefits {
+    margin-top: 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.benefits div {
+    color: palevioletred;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.benefits div::first-letter {
+     color: #f28c28;
+}
+
+.support {
+    margin-top: 55px;
+    padding: 22px;
+    border-left: 4px solid purple;
+    border-radius: 5px;
+}
+
+.support span {
+    font-size: 20px;
+    letter-spacing: 1.5px;
+    color: rgb(116, 48, 194);
+    font-weight: 800;
+}
+
+.support h3 {
+    margin: 10px 0;
+    color:rgb(218, 44, 102);
+}
+
+.support p {
+    color: rgb(217, 15, 82); ;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* FORM CARD */
+
+.formCard {
+
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+    width:47vw;
+    height: 100%;
+    padding-bottom: 20em;
+    padding: 15px 40px;
+    border-radius: 14px;
+    border: 1px solid #e9edf3;
+    box-shadow: 0 15px 55px rgba(113, 155, 209, 0.07);
+
+}
+
+.formHeading {
+    margin-bottom: 30px;
+}
+
+.formHeading > span {
+    font-size: 11px;
+    color: #3478d4;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.formHeading h2 {
+    font-size: 27px;
+    margin: 10px 0;
+    color: white;
+}
+
+.formHeading p {
+    font-size: 14px;
+    color: #8b9bb8;
+}
+
+/* INPUTS */
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 21px;
+}
+
+.formGroup label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #1c4f91;
+    margin-bottom: 10px;
+}
+
+.formGroup input,
+.formGroup select,
+.formGroup textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 15px;
+    border: 1px solid #dfe5ed;
+    border-radius: 7px;
+    outline: none;
+    background: #fafbfd;
+    color:black;
+    font-size: 13px;
+    font-family: inherit;
+    transition: 0.25s ease;
+}
+
+.formGroup input:focus,
+.formGroup select:focus,
+.formGroup textarea:focus {
+    border-color: #3478d4;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(52, 120, 212, 0.09);
+}
+
+.formGroup textarea {
+    resize: vertical;
+}
+
+/* PRICE */
+
+.price {
+    background: #f1f6fd;
+    border: 1px solid #e2ebf8;
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 25px 0;
+}
+
+.price span {
+    color: #728096;
+    font-size: 12px;
+}
+
+.price h2 {
+    color: #1c4f91;
+    margin: 8px 0 0;
+    font-size: 25px;
+}
+
+.priceLabel {
+    background: #dceafe;
+    color:  #1c4f91 !important;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-weight: 700;
+}
+
+/* BUTTON */
+
+.formCard button {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 7px;
+    background:  rgb(227, 121, 156)  ;
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.formCard button:hover {
+    background:  rgb(116, 48, 194);
+}
+
+.formCard button span {
+    margin-left: 8px;
+    font-size: 18px;
+}
+
+.terms {
+    text-align: center;
+    color:  rgb(116, 48, 194) ;
+    font-size: 11px;
+    margin-top: 20px;
+}
+.bookingsuccess {
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ justify-content: center;
+  max-width: 700px;
+  margin: 70px auto;
+  padding: 35px;
+  text-align: center;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+}
+
+.bookingsuccess h1 {
+  color: #14243c;
+  margin-bottom: 15px;
+}
+
+.bookingsuccess > p {
+  color: #657187;
+}
+
+.bookingsummary {
+  background: #f5f8fc;
+  text-align: left;
+  padding: 25px;
+  margin: 25px 0;
+  border-radius: 8px;
+  line-height: 2;
+}
+
+.bookingsummary h3:last-child {
+  color: #f28c28;
+}
+
+.bookingsuccess button {
+  background: #f28c28;
+  color: white;
+  padding: 14px 22px;
+  border: none;
+  border-radius: 7px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+    .bookingLayout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        margin: 0px ;
+        padding:20px;
+    }
+
+    .intro h1 {
+        font-size: 36px;
+    }
+    .formCard {
+        align-items: center;
+        padding: 24px 18px;
+        width:80vw;
+        height:75vh;
+
+    }
+    .support {
+        margin-top: 30px;
+    }
+}
+
+@media (max-width: 550px) {
+    .header {
+        padding: 0 5%;
+        height: 100%;
+    }
+
+    .header nav {
+        gap: 1px;
+    }
+
+    .header nav a {
+        font-size: 11px;
+    }
+
+    .header h2 {
+        font-size: 20px;
+    }
+
+    .bookingLayout {
+        padding: 0 15px;
+        display:flex;
+        flex-direction: column;
+        align-items: center;
+        height: 120%;
+        
+    }
+
+    .formCard {
+        padding: 24px 18px;
+        width:80vw;
+        height: 110%;
+
+    }
+
+    .intro h1 {
+        font-size: 32px;
+    }
+      .bookingpage {
+    padding: 40px 5%;
+  }
+
+  .bookingform {
+    padding: 22px;
+  }
+
+  .bookingheading h1 {
+    font-size: 30px;
+  }
+}

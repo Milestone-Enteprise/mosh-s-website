@@ -1,0 +1,93 @@
+.container {
+      display:flex;
+      flex-direction:column;
+      align-items: center;
+      justify-content: center;
+      background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.25),
+            rgba(0, 0, 0, 0.25)
+        ),
+        url("../image/loginImg.webp");
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size:fill;
+      padding: 30px;
+      width: 100%;
+      height: 100vh;
+      text-align: center;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+      
+    }
+
+    h2 {
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    p {
+      margin-bottom: 20px;
+      color: #555;
+    }
+
+    .otp {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 2px;
+
+    }
+
+    .otp input {
+      width: 60px;
+      height: 70px;
+      font-size: 22px;
+      text-align: center;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      outline: none;
+      transition: 0.2s;
+    }
+
+    .otp-inputs input:focus {
+      border-color: #4a90e2;
+      box-shadow: 0 0 5px rgba(74, 144, 226, 0.5);
+    }
+
+    button {
+      width: 30%;
+      padding: 12px;
+      background: #4a90e2;
+      border: none;
+      color: white;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.2s;
+      margin-top: 15px;
+    }
+
+    button:hover {
+      background: #3c83cb;
+    }
+    .otp span{
+     font-size: smaller;
+     text-align: end;
+     margin-left: 70%;
+     color: red;
+     cursor: pointer;
+    }
+    .error {
+      color: red;
+      margin-top: 10px;
+    }
+
+    .success {
+      color: green;
+      margin-top: 10px;
+    }
+
+    .resend-btn:hover {
+      text-decoration: underline;
+      opacity: 0.3;
+    }

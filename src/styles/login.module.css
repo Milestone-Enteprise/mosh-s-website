@@ -1,0 +1,380 @@
+
+
+
+
+/* ============================
+   MAIN PAGE LAYOUT
+============================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    font-size: auto;
+    background: #f5f7fc;
+}
+
+.LoginLayout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    width: 100%;
+    min-height: 70vh;
+    padding: 8em 5em;
+    box-sizing: border-box;
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.25),
+            rgba(0, 0, 0, 0.25)
+        ),
+        url("../image/loginImg.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+/* ============================
+   LEFT CONTAINER - BACKGROUND
+============================ */
+
+.container  {
+    font-size: 20px;
+    padding: 4em 3em;
+    border-radius: 18px 0 0 18px;
+    width: 50vw;
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    backdrop-filter: blur(1px);
+}
+
+
+/* ============================
+   RIGHT CONTAINER - LOGIN FORM
+============================ */
+
+
+
+/* ============================
+   HEADINGS
+============================ */
+
+.container h2 {
+    margin-bottom: 24px;
+    color: #2a256e;
+    font-size: 2.5rem;
+    font-weight: 800;
+    text-align: center;
+}
+.container h1{
+    color:#2a256e;
+}
+.containers h2 {
+    margin-bottom: 30px;
+    text-align: center;
+    color:  #2a256e;
+    font-size: 1.9rem;
+    font-weight: 700;
+}
+
+
+/* ============================
+   FORM GROUPS
+============================ */
+
+.loginbrand {
+    font-size: 29px;
+    font-weight: 800;
+    color: #4b12e7;
+    margin-bottom: 45px;
+    letter-spacing: -1px;
+    
+}
+
+.brandhighlight {
+    color: #7950e8;
+}
+
+.googlelogincard h1 {
+    font-size: 36px;
+    color: #172033;
+    margin-bottom: 12px;
+}
+
+.logindescription {
+    color:  #2a256e;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.googleloginbtn {
+    width: 100%;
+    min-height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    background: none;
+    color: black;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.googleloginbtn:hover {
+    background: #9471f7;
+    box-shadow: 0 8px 20px rgba(79, 70, 150, 0.12);
+    transform: translateY(-2px);
+}
+
+.googleloginbtn:active {
+    transform: scale(0.98);
+}
+
+.logindivider {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 35px 0;
+    color: #9298a8;
+}
+
+.logindivider span {
+    flex: 1;
+    height: 1px;
+    background: #dedfe7;
+}
+
+.logindivider p {
+    font-size: 15px;
+}
+.formgroup {
+    margin-bottom: 22px;
+    text-align: left;
+}
+.passwordContainer{
+  width:100%;
+  display: flex;
+  flex-direction: row;
+  height: 6vh;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 10px;
+  padding-right: 4px;
+}
+.formgroup label {
+    display: block;
+    margin-bottom: 9px;
+    font-weight: 600;
+    color: #111;
+    font-size: 0.95rem;
+}
+
+.formgroup input {
+    width: 100%;
+    padding: 15px 18px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 10px;
+    font-size: 15px;
+    color: black;
+    background: rgba(255, 255, 255, 0.12);
+    transition: 0.3s ease;
+}
+.passwordContainer input {
+    width: 100%;
+    padding: 15px 18px;
+    border-radius: 10px;
+    border-right: none;
+    color: black;
+    font-size: 15px;
+    background: none;
+    outline: none;
+    transition: 0.3s ease;
+}
+.formgroup input::placeholder,.passwordContainer input::placeholder {
+    color: #c2ccdc;
+}
+
+
+.passwordContainer button{
+    width: 5vw;
+    height: 6vh;
+    background: none;
+    margin:0;
+    padding: 0;
+    border-radius: 10px;
+}
+.passwordContainer button:hover{
+    cursor: pointer;
+    background: none;
+}
+.seePassword{
+    width: 50%;
+    height: 50%;
+}
+/* ============================
+   LOGIN AND SIGNUP BUTTONS
+============================ */
+
+
+.loginbtn,
+.signupbtn {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(
+        100deg,
+        #079cff,
+        #0755ee
+    );
+    color: #fff;
+    border: none;
+    border-radius: 35px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 18px rgba(0, 119, 255, 0.25);
+}
+
+.loginbtn:hover,
+.signupbtn:hover {
+    background: linear-gradient(
+        100deg,
+        #0878d9,
+        #203960
+    );
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(0, 119, 255, 0.35);
+}
+
+
+/* ============================
+   TOGGLE LINK
+============================ */
+
+.togglelink {
+    color: #33b6ff;
+    cursor: pointer;
+    text-align: center;
+    display: block;
+    margin-top: 25px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.togglelink:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+
+/* ============================
+   RESPONSIVE DESIGN
+============================ */
+
+@media (max-width: 1200px) {
+
+    .LoginLayout {
+        padding: 20px;
+    }
+
+    .container {
+        padding: 8em 3em;
+        width: 55%;
+    }
+
+    .containers {
+        width: 55%;
+        padding: 3em 2em;
+    }
+}
+
+
+@media (max-width: 1000px) {
+
+    .LoginLayout {
+        flex-direction: column;
+       
+        gap: 0;
+    }
+
+    .container {
+        width: 100%;
+        min-height: 300px;
+        padding: 4em 2em;
+        border-radius: 18px 18px 0 0;
+        background-position: center;
+    }
+
+    .containers {
+        width: 100%;
+        min-height: auto;
+        padding: 3em 2em;
+        border-radius: 0 0 18px 18px;
+    }  
+    .passwordContainer{
+        width:100%;
+        height: 4.1vh;
+    }
+    .passwordContainer button{
+    width: 10vw;
+    height: 4vh;
+    margin:0;
+    padding: 0;
+    border-radius: 10px;
+}
+
+
+}
+
+
+@media (max-width: 480px) {
+
+    .LoginLayout {
+        padding: 10px;
+    }
+
+    .container {
+        min-height: 240px;
+        padding: 3em 1.5em;
+    }
+
+    .container h2 {
+        font-size: 2rem;
+    }
+
+    .containers {
+        padding: 2.5em 1.3em;
+    }
+
+    .containers h2 {
+        font-size: 1.5rem;
+    }
+
+    .formgroup input {
+        padding: 13px;
+    }
+    .passwordContainer{
+        width:100%;
+        height: 4.1vh;
+    }
+    .passwordContainer button{
+    width: 10vw;
+    height:4vh;
+    margin:0;
+    padding: 0;
+    border-radius: 10px;
+}
+}
