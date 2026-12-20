@@ -1,0 +1,7 @@
+#large modules 
+/node_modules
+
+
+#env files contain sesntive info
+.env
+  
