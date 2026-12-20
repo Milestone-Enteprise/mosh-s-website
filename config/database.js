@@ -4,12 +4,14 @@ import dotenv from "dotenv"
 dotenv.config();
 
 export const database = mysql.createPool({
-    host : process.env.DB_HOST,
-    user : process.env.DB_USER,
-    password:process.env.DB_PASSWORD,
-    database:process.env.DB_NAME,
-    port: process.env.DB_PORT,
-
+    host : process.env.TIDB_HOST,
+    user : process.env.TIDB_USER,
+    password:process.env.TIDB_PASSWORD,
+    database:process.env.TIDB_DATABASE,
+    port: process.env.TIDB_PORT,
+    ssl: {
+             minVersion: 'TLSv1.2'
+    },
    waitForConnections : true,
    queueLimit: 0,
    connectionLimit: 10,
