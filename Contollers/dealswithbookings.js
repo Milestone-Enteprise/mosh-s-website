@@ -16,7 +16,7 @@ async function customersBooking(req,res){
 }
 async function getBooking(req,res){
     try{
-        const [booking] = await database.query("select errands.id,errand_type,errands.errand_status,errands.errand_description,errands.pickup_location,errands.destination, services.services,services.price from errands inner join services ON errands.errand_type = services.services");
+        const booking = await database.execute("select errands.id,errand_type,errands.errand_status,errands.errand_description,errands.pickup_location,errands.destination, services.services,services.price from errands inner join services ON errands.errand_type = services.services");
         res.json({
             message: 'this are your bookings',
             booking
@@ -30,7 +30,7 @@ async function getBooking(req,res){
 async function deleteBooking(req,res){
     try{ 
         const id = req.params.id
-        const deleteErrand = await database.query(`delete from errands where id = '${id}'`)
+        const deleteErrand = await database.execute('delete from errands where id = ?', [id])
         console.log(id);
         res.json({
             message: "Your Errand has been cancelled",

@@ -29,15 +29,15 @@ passport.use(
            
 //===============================check if user exists =======================
 
-            const [user] = await database.query('select * from customers  where google_id = ?',[googleId]);
+            const user = await database.execute('select * from customers  where google_id = ?',[googleId]);
             if(user.length>0){
                 return done(null,user[0])
             }
 
 // >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> check the email address of the user if it exists <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
 
-            const [usersEmail] = await database.query('select * from customers where customer_email=?',[email]);
-            if(usersEmail> 0){
+            const usersEmail = await database.execute('select * from customers where customer_email=?',[email]);
+            if(usersEmail.length > 0){
                 const user= usersEmail[0];
                 if(!user.google_id){
                      return done(null,false);
@@ -47,10 +47,17 @@ passport.use(
 
 // >>>>>>>>>>>>>>>>>>>>>>>>>>>new customer inserted to the database<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
 
-            const [customers] = await database.execute('insert into customers(customers_name,profilepicture,google_id,customer_email,role) values(?,?,?,?,"customer")',[name,photo,googleId,email])
+            const customerResult = await database.execute(
+                'insert into customers(customers_name,profilepicture,google_id,customer_email,role) values(?,?,?,?,"customer")',
+                [name,photo,googleId,email],
+                { fullResult: true }
+            )
             
-            const [newUSer] = await database.query("select * from customers where customers_id = ?",[customers.insertId]);
-            return done(null,newUSer[0])
+            const newUser = await database.execute(
+                "select * from customers where customers_id = ?",
+                [customerResult.lastInsertId]
+            );
+            return done(null,newUser[0])
              
         }catch(error){
             console.log(error.message);
@@ -69,7 +76,7 @@ passport.serializeUser( async(user,done)=>{
 //retrives the users 
 
 passport.deserializeUser(async(id,done)=>{
-    const [users] = await database.query('select profilepicture,customers_name,customer_email from customers where customers_id = ?',[id]);
+    const users = await database.execute('select profilepicture,customers_name,customer_email from customers where customers_id = ?',[id]);
     if(users.length === 0){
         return done(null,false);
     }
