@@ -1,5 +1,6 @@
 import express from 'express'
 const route = express.Router();
+import { login } from '../Contollers/login.js'
 import authenticate from "../middleware/authenticationuser.js";
 
 
@@ -18,5 +19,11 @@ route.get('/admin/dashboard', authenticate, (req,res)=>{
 });
 
 
-export default route
+route.post("/api/login",login,(req,res)=>{
+    res.json({
+        message: "sucessfully login",
+    })
+});
+
+export {route}
 
