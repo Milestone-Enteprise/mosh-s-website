@@ -1,17 +1,17 @@
 {
   "files": {
     "main.css": "/mosh-s-website/static/css/main.0abd46ce.css",
-    "main.js": "/mosh-s-website/static/js/main.579b7485.js",
+    "main.js": "/mosh-s-website/static/js/main.b73a6801.js",
     "static/js/453.62e0f218.chunk.js": "/mosh-s-website/static/js/453.62e0f218.chunk.js",
     "static/media/bookings.png": "/mosh-s-website/static/media/bookings.62cea660dc3f10a5342c.png",
     "static/media/loginImg.webp": "/mosh-s-website/static/media/loginImg.e4a2ca98a70b1462b1b7.webp",
     "index.html": "/mosh-s-website/index.html",
     "main.0abd46ce.css.map": "/mosh-s-website/static/css/main.0abd46ce.css.map",
-    "main.579b7485.js.map": "/mosh-s-website/static/js/main.579b7485.js.map",
+    "main.b73a6801.js.map": "/mosh-s-website/static/js/main.b73a6801.js.map",
     "453.62e0f218.chunk.js.map": "/mosh-s-website/static/js/453.62e0f218.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.0abd46ce.css",
-    "static/js/main.579b7485.js"
+    "static/js/main.b73a6801.js"
   ]
 }
