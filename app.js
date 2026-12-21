@@ -14,7 +14,9 @@ app.use(express.json());
 // this is what allow the front end and backend communicate while on different ports
 
 app.use(cors({ 
-    origin: "http://localhost:3000",
+    origin: "https://milestone-enteprise.github.io",
+    methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
+    allowedHeaders: ['Content-Type', 'Authorization'],
     credentials : true,
  }));
  
@@ -55,7 +57,8 @@ app.use("/",servicesRoute);
 import { GoogleRoute } from './routes/googlesingup.js';
 app.use("/",GoogleRoute);
 
-
+import { route } from './routes/renderlogin.js';
+app.use("/",route);
 
 //=================================================== booking errands  ===============================================================================
 

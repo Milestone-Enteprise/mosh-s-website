@@ -11,7 +11,7 @@ GoogleRoute.get("/api/google",passport.authenticate("google",{
 
 
 GoogleRoute.get("/auth/google/callback",passport.authenticate("google",{
-    failureRedirect: "http://localhost:3000/"
+    failureRedirect: "https://milestone-enteprise.github.io/mosh-s-website/index.html"
 }),(req,res)=>{
     const user = req.user;
 
@@ -34,7 +34,7 @@ GoogleRoute.get("/auth/google/callback",passport.authenticate("google",{
             expiresIn: process.env.JWT_EXPIRES || "3h"
         }
     )
-    res.redirect(`http://localhost:3000/users#token=${encodeURIComponent(token)}`)
+    res.redirect(`https://milestone-enteprise.github.io/mosh-s-website/users#token=${encodeURIComponent(token)}`)
 })
 
 export {GoogleRoute}
