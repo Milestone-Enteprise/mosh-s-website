@@ -146,7 +146,7 @@ async function handleSubmit(event) {
         const destination =formData.destination;
         const description =formData.description;  
     try{
-        const response = await fetch("http://localhost:6508/api/bookederrand",{
+        const response = await fetch("https://mosh-wa-errands-backend.mmikeelvis001.workers.dev/api/bookederrand",{
             method:'POST',
             headers:{
                 "Content-Type":"application/json",

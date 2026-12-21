@@ -1,5 +1,5 @@
 {
-  "homepage":"http://Milestone-Enterprise.github.io/mosh-s-website",
+  "homepage": "http://Milestone-Enterprise.github.io/mosh-s-website",
   "name": "moshwaerrands",
   "version": "0.1.0",
   "packageManager": "npm@11.19.1",
@@ -19,8 +19,8 @@
   },
   "scripts": {
     "start": "react-scripts start",
-    "predeploy":"npm run build",
-    "deploy":"gh-pages -d build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build",
     "build": "react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
@@ -44,6 +44,7 @@
     ]
   },
   "devDependencies": {
-    "gh-pages": "^6.3.0"
+    "gh-pages": "^6.3.0",
+    "wrangler": "^4.176.0"
   }
 }

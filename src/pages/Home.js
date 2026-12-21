@@ -32,7 +32,7 @@ function Home() {
       try {
 
         const response = await fetch(
-          'http://localhost:6508/api/services',
+          'https://mosh-wa-errands-backend.mmikeelvis001.workers.dev/api/services',
           { signal: controller.signal }
         );
 

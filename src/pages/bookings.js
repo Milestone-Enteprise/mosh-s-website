@@ -13,7 +13,7 @@ function Bookings() {
     removeBooking(id);
      setErrandBooking((currentBookings) =>
       currentBookings.filter((booking) => booking.id !== id))
-    const response = await fetch(`http://localhost:6508/api/cancellederrand/${id}`,{
+    const response = await fetch(`https://mosh-wa-errands-backend.mmikeelvis001.workers.dev/api/cancellederrand/${id}`,{
        method:'DELETE',
        headers:{
          "Authorization": `Bearer ${localStorage.getItem('token')}`,
@@ -37,7 +37,7 @@ function Bookings() {
     try {
       async function fetchbooking(){
         try{
-              const response = await fetch("http://localhost:6508/api/getbooking", {
+              const response = await fetch("https://mosh-wa-errands-backend.mmikeelvis001.workers.dev/api/getbooking", {
                 headers:{
                   "Authorization": `Bearer ${localStorage.getItem('token')}`,
                 },

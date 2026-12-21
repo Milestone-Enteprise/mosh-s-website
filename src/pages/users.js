@@ -46,7 +46,7 @@ const loginHandler = ((event)=>{
 
 const googleLogin= async()=>{
 
-window.location.href = "http://localhost:6508/api/google";
+window.location.href = "https://mosh-wa-errands-backend.mmikeelvis001.workers.dev/api/google";
 }
 
 
@@ -58,7 +58,7 @@ window.location.href = "http://localhost:6508/api/google";
     event.preventDefault();
     try{
 
-    const response = await fetch('http://localhost:6508/api/login',{
+    const response = await fetch('https://mosh-wa-errands-backend.mmikeelvis001.workers.dev/api/login',{
         method:'POST',
         headers:{'Content-Type':"application/json"},
         body: JSON.stringify({email})
@@ -180,7 +180,7 @@ const signUpForm = async (event) => {
  saveUsers(user)
 
      try {      
-        const response = await fetch('http://localhost:6508/api/register',{
+        const response = await fetch('https://mosh-wa-errands-backend.mmikeelvis001.workers.dev/api/register',{
                 method: 'POST',
                 headers:{'Content-Type':"application/json"},
                 body: JSON.stringify({name,email,phone,username,password})

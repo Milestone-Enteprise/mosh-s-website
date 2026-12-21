@@ -44,7 +44,7 @@ const   otpsenderButton = async()=>{
 //================================= fectch  request ==================================
 
 
-        const response = await fetch('http://localhost:6508/api/verification',{
+        const response = await fetch('https://mosh-wa-errands-backend.mmikeelvis001.workers.dev/api/verification',{
                 method: 'POST',
                 headers:{'Content-Type':"application/json"},
                 body: JSON.stringify({otpentered,name,email,phone,username,password})
