@@ -1,7 +1,7 @@
 import './App.css';
 import React from "react";
 import {
-  BrowserRouter,
+  HashRouter,
   Routes,
   Route
 } from "react-router-dom";
@@ -18,7 +18,7 @@ import Protectedpages from './components/protectedpage';
 
 function App() {
   return (
-    <BrowserRouter basename={'http://Milestone-Enterprise.github.io/mosh-s-website'}>
+    <HashRouter>
       <Navbar />
       <Routes>
          <Route path="/" element={<Home />} />
@@ -29,7 +29,7 @@ function App() {
          <Route path='/users' element={<User/>}/>
          <Route path='/verification'element={<Verify/>}/>
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
 
   );
 }

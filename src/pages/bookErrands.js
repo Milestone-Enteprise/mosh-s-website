@@ -12,6 +12,11 @@ import gsap from "gsap";
 function logo(overLay, submitted, navigate){
     const overlay = overLay.current;
     if (!overlay) return;
+    const targetScale = Math.min(
+        4,
+        window.innerWidth / overlay.offsetWidth,
+        window.innerHeight / overlay.offsetHeight
+    );
 
     gsap.set(overlay, {
         opacity: 0,
@@ -38,7 +43,7 @@ function logo(overLay, submitted, navigate){
 
     tl.to(overlay, {
         opacity: 1,
-        scale: 4,
+        scale: targetScale,
         duration: 3,
         ease: "power1.inOut",
         delay: 0.2,

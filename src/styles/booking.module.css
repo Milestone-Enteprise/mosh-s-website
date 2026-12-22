@@ -153,7 +153,7 @@
   font-size: 12px;
 }
 
-.detailItem strong {
+.detailItem strong { 
   font-size: 13px;
   color: #374151;
   overflow-wrap: anywhere;
@@ -201,6 +201,18 @@
   margin: 80px auto;
   color: #6b7280;
 }
+.cancel{
+  color:palevioletred;
+  opacity:0.8;
+}
+.cancel:hover{
+  transform: translateY(2px);
+  cursor: pointer;
+  opacity:1;
+  color: #8d46ff;
+  transition: transform 2s ease-in-out;
+}
+
 @media (max-width: 850px) {
   .bookingPage {
     width: 94%;
