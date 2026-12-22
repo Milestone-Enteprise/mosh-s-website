@@ -18,7 +18,7 @@ import Protectedpages from './components/protectedpage';
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={'http://Milestone-Enterprise.github.io/mosh-s-website'}>
       <Navbar />
       <Routes>
          <Route path="/" element={<Home />} />
